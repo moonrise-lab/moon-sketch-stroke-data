@@ -1,6 +1,6 @@
 # 月のあそびば 筆画データ
 
-「月のあそびば」のドリルで使う、ひらがなと数字の筆画データです。[公開ページ](https://fanfanmoty.github.io/moon-sketch-stroke-data/)
+「月のあそびば」のドリルで使う、ひらがなと数字の筆画データです。[公開ページ](https://moonrise-lab.github.io/moon-sketch-stroke-data/)
 
 ## 配布版 v1
 
