@@ -2,7 +2,7 @@ KanjiVG (r20260714) used in 月のあそびば
 https://kanjivg.tagaini.net/
 Source: https://github.com/KanjiVG/kanjivg/releases/tag/r20260714
 
-practice-strokes.json converts the SVG glyphs for digits 0 through 9 to absolute cubic coordinates for the app. Produced by tools/prepare_kana_workbook.py --digits. The entry correction used by the converter leaves the previously published numeral paths 1, 2, and 3 unchanged. The glyph for 10 is composed from digit 1 and digit 0 by scaling them uniformly and positioning them side by side. The stroke order and direction are retained. The converted data is licensed under CC BY-SA 3.0.
+practice-strokes.json converts the SVG glyphs for digits 0 through 9 to absolute cubic coordinates for the app. Produced by tools/prepare_kana_workbook.py --digits. The entry correction used by the converter leaves the previously published numeral paths 1, 2, and 3 unchanged. The glyph for 10 is composed from digit 1 and digit 0 by scaling them uniformly and positioning them side by side. The stroke of digit 8 is reversed so that it starts at the upper right and turns left over the top, as taught in Japanese elementary schools. The stroke order and direction of the other digits are retained. The converted data is licensed under CC BY-SA 3.0.
 https://creativecommons.org/licenses/by-sa/3.0/
 
 Copyright (C) 2009/2010/2011 Ulrich Apel.
