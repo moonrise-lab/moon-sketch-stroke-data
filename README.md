@@ -9,7 +9,7 @@
 | 清音ひらがな46字 | [JSON](kanjivg/v4/kana-workbook-strokes.json) | [NOTICE](kanjivg/v4/kana-workbook-NOTICE.txt) |
 | 数字0〜9・10 | [JSON](kanjivg/v4/practice-strokes.json) | [NOTICE](kanjivg/v4/NOTICE.txt) |
 
-元データは KanjiVG r20260714（© 2009/2010/2011 Ulrich Apel）です。ひらがなは、対象の画の書き出しから短い毛筆の入りを除きました。v4では、に・た・う・え・む・ふ・おの終筆の返しを除き、むの結び・上がり・点、あの3画目の書き出し、るの結びを調整しました。画数・画順・方向は保っています。数字の筆画はv3と同一です。数字1・2・3の線の形はv2までと同じです。0〜9をKanjiVGから変換し、8は学校の書き方に合わせて筆画の向きを逆にしました。10は1と0を同じ比率で縮小して左右に並べています。 [KanjiVG公式サイト](https://kanjivg.tagaini.net/) · [元の配布版](https://github.com/KanjiVG/kanjivg/releases/tag/r20260714)
+元データは KanjiVG r20260714（© 2009/2010/2011 Ulrich Apel）です。ひらがなは、対象の画の書き出しから短い毛筆の入りを除きました。v4では、に・た・う・え・む・ふ・おの終筆の返しを除き、う・えの1画目を右下がりの点にし、おの3画目を巻き込む前で止め、むの結び・上がり・点、あの3画目の書き出し、るの結びを調整しました。画数・画順・方向は保っています。数字の筆画はv3と同一です。数字1・2・3の線の形はv2までと同じです。0〜9をKanjiVGから変換し、8は学校の書き方に合わせて筆画の向きを逆にしました。10は1と0を同じ比率で縮小して左右に並べています。 [KanjiVG公式サイト](https://kanjivg.tagaini.net/) · [元の配布版](https://github.com/KanjiVG/kanjivg/releases/tag/r20260714)
 
 配布する加工データは、ライセンスの条件に沿って再利用・改変・再配布できます。[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
 

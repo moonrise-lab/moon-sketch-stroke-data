@@ -2,7 +2,7 @@ KanjiVG (r20260714) used in 月のあそびば
 https://kanjivg.tagaini.net/
 Source: https://github.com/KanjiVG/kanjivg/releases/tag/r20260714
 
-kana-workbook-strokes.json converts the 46 modern hiragana SVG glyphs to absolute cubic coordinates for the app. Short calligraphic entries at the start of selected strokes were trimmed. Selected stroke endings in に, た, う, え, む, ふ, and お were trimmed to remove calligraphic return hooks. The loop and final rising curve of む were redrawn, and its third stroke was moved higher. The beginning of the third stroke of あ was extended and the loop of る was closed. Stroke counts, stroke order, and drawing directions are retained. The converted data is licensed under CC BY-SA 3.0.
+kana-workbook-strokes.json converts the 46 modern hiragana SVG glyphs to absolute cubic coordinates for the app. Short calligraphic entries at the start of selected strokes were trimmed. Selected stroke endings in に, た, う, え, む, ふ, and お were trimmed to remove calligraphic return hooks. The first strokes of う and え were redrawn to slant downward. The loop and final rising curve of む were redrawn, and its third stroke was moved higher. The beginning of the third stroke of あ was extended and the loop of る was closed. Stroke counts, stroke order, and drawing directions are retained. The converted data is licensed under CC BY-SA 3.0.
 Produced by tools/prepare_kana_workbook.py from the above source archive.
 https://creativecommons.org/licenses/by-sa/3.0/
 
